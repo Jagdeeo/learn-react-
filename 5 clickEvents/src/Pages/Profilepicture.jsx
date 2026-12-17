@@ -8,7 +8,7 @@ export default function Profilepicture() {
       } 
   return (
     <div className='h-40 w-40  flex justify-center items-center flex-col '>
-     <img className='rounded-2xl border w-2/4 rounded'onClick={ e =>handelClick(e)} src={img} alt="" />
+     <img className='rounded-2xl border w-2/4'onClick={ e =>handelClick(e)} src={img} alt="" />
      <b className='hover:text-blue-600 text-nowrap ' >Click logo to hide </b>
     </div>
   )
